@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageVault | Digital Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">📚 PageVault</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#library">Library</a></li>
+                <li><a href="#borrowed">My Books</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <span id="welcomeUser"></span>
+
+                <button id="themeToggle" class="theme-btn"
+                    aria-label="Toggle dark mode">🌙</button>
+
+                <button id="logoutBtn" class="logout-btn">
+                    Logout
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="hero-tag">WELCOME TO PAGEVAULT</span>
+
+            <h1>Discover Your Next<br>
+                Favourite Book.</h1>
+
+            <p>
+                Explore thousands of stories, knowledge and adventures
+                in one digital library.
+            </p>
+
+            <a href="#library" class="hero-btn">
+                Explore Library →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <span>📚</span>
+            <span>📖</span>
+            <span>✨</span>
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD STATISTICS -->
+
+    <section class="stats-section">
+
+        <div class="stat-card">
+            <span>📚</span>
+            <div>
+                <h3 id="totalBooks">0</h3>
+                <p>Total Books</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <span>📖</span>
+            <div>
+                <h3 id="borrowedCount">0</h3>
+                <p>Borrowed Books</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <span>❤️</span>
+            <div>
+                <h3 id="favouriteCount">0</h3>
+                <p>Favourites</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SEARCH -->
+
+    <section class="search-section">
+        <h2>Find Your Next Read</h2>
+
+        <input type="search"
+            id="searchInput"
+            placeholder="🔍 Search by book title or author...">
+    </section>
+
+    <!-- CATEGORIES -->
+
+    <section class="categories" id="library">
+
+        <h2>Book Categories</h2>
+
+        <div class="category-grid">
+
+            <button class="category active"
+                data-category="All">🌟 All Books</button>
+
+            <button class="category"
+                data-category="Technology">💻 Technology</button>
+
+            <button class="category"
+                data-category="Science">🔬 Science</button>
+
+            <button class="category"
+                data-category="Fiction">📖 Fiction</button>
+
+            <button class="category"
+                data-category="History">🏛️ History</button>
+
+            <button class="category"
+                data-category="Education">🎓 Education</button>
+
+        </div>
+
+    </section>
+
+    <!-- FILTERS AND SORTING -->
+
+    <section class="filter-section">
+
+        <div>
+            <label for="sortBooks">Sort Books:</label>
+
+            <select id="sortBooks">
+                <option value="default">Default</option>
+                <option value="az">Title A - Z</option>
+                <option value="za">Title Z - A</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="availabilityFilter">Availability:</label>
+
+            <select id="availabilityFilter">
+                <option value="all">All Books</option>
+                <option value="available">Available</option>
+                <option value="borrowed">Borrowed by Me</option>
+            </select>
+        </div>
+
+    </section>
+
+    <!-- BOOK COLLECTION -->
+
+    <section class="library-section">
+
+        <div class="section-heading">
+            <h2>Explore Our Collection</h2>
+            <span id="bookCount"></span>
+        </div>
+
+        <div class="book-grid" id="bookGrid"></div>
+
+    </section>
+
+    <!-- MY BOOKS -->
+
+    <section class="my-books" id="borrowed">
+
+        <h2>📚 My Borrowed Books</h2>
+
+        <div id="borrowedList" class="borrowed-list">
+            <p>No books borrowed yet.</p>
+        </div>
+
+        <h2 class="fav-heading">❤️ My Favourite Books</h2>
+
+        <div id="favouriteList" class="borrowed-list">
+            <p>No favourite books yet.</p>
+        </div>
+
+    </section>
+
+    <!-- BOOK DETAILS MODAL -->
+
+    <div class="modal" id="bookModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close"
+                id="closeModal" aria-label="Close">×</button>
+
+            <div id="modalDetails"></div>
+
+        </div>
+
+    </div>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>About PageVault</h2>
+
+        <p>
+            PageVault is a digital library platform designed to make
+            reading and learning easier. Users can explore books,
+            search collections, borrow books and save their favourites.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <h3>📚 PageVault</h3>
+
+        <p>Your knowledge journey starts here.</p>
+
+        <p>© 2026 PageVault Digital Library | Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

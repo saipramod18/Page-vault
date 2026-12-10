@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageVault | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <div class="auth-left">
+            <div class="auth-brand">📚 PageVault</div>
+
+            <div class="auth-message">
+                <span class="auth-tag">YOUR DIGITAL LIBRARY</span>
+
+                <h1>Discover stories.<br>
+                    <span>Expand your world.</span>
+                </h1>
+
+                <p>
+                    Explore knowledge, discover new books
+                    and make every reading moment count.
+                </p>
+
+                <div class="auth-decoration">
+                    <span>📘</span>
+                    <span>📗</span>
+                    <span>📙</span>
+                </div>
+            </div>
+
+            <p class="auth-footer">
+                READ · LEARN · GROW
+            </p>
+        </div>
+
+        <div class="auth-right">
+
+            <div class="mobile-brand">📚 PageVault</div>
+
+            <div class="auth-heading">
+                <span id="authSubtitle">WELCOME BACK</span>
+                <h2 id="authTitle">Sign in to PageVault</h2>
+                <p id="authDescription">
+                    Enter your details to access your library.
+                </p>
+            </div>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active"
+                    id="loginTab" type="button">
+                    Sign In
+                </button>
+
+                <button class="auth-tab"
+                    id="registerTab" type="button">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+                <input type="email" id="loginEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="loginPassword"
+                        placeholder="Enter your password" required>
+
+                    <button type="button"
+                        class="show-password"
+                        data-target="loginPassword">
+                        Show
+                    </button>
+                </div>
+
+                <div class="auth-options">
+                    <label class="remember">
+                        <input type="checkbox" id="rememberMe">
+                        Remember me
+                    </label>
+                </div>
+
+                <p class="auth-error" id="loginError"></p>
+
+                <button type="submit" class="auth-submit">
+                    Sign In →
+                </button>
+
+            </form>
+
+            <!-- REGISTER FORM -->
+
+            <form id="registerForm" hidden>
+
+                <label>Full Name</label>
+                <input type="text" id="registerName"
+                    placeholder="Enter your full name"
+                    minlength="2" required>
+
+                <label>Email Address</label>
+                <input type="email" id="registerEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Department</label>
+                <select id="registerDepartment" required>
+                    <option value="">Select Department</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Electronics</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                    <option>Electrical</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="registerPassword"
+                        placeholder="Create a password"
+                        minlength="8" required>
+
+                    <button type="button"
+                        class="show-password"
+                        data-target="registerPassword">
+                        Show
+                    </button>
+                </div>
+
+                <label>Confirm Password</label>
+
+                <input type="password" id="confirmPassword"
+                    placeholder="Confirm your password"
+                    required>
+
+                <p class="auth-error" id="registerError"></p>
+
+                <button type="submit" class="auth-submit">
+                    Create Account →
+                </button>
+
+            </form>
+
+            <p class="auth-bottom">
+                By continuing, you agree to use PageVault responsibly.
+            </p>
+
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
